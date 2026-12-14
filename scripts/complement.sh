@@ -31,7 +31,7 @@
 set -euo pipefail
 
 # Bump deliberately, with the allowlist re-baselined in the same commit.
-COMPLEMENT_REV=7bcf2103e571514c2c628b41099f97f1f83c0519
+COMPLEMENT_REV=38a76041346f64a384f569e090248ff947a1ecd3
 PACKAGES=("./tests/csapi" "./tests")
 # COMPLEMENT_PACKAGES overrides the list (space separated), e.g.
 # "./tests/spindle" for this repository's own tests in complement/tests,

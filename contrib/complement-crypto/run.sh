@@ -30,10 +30,10 @@ set -euo pipefail
 
 # Bump deliberately: what a newer suite asks of the server is what somebody
 # should read before CI asks it.
-COMPLEMENT_CRYPTO_REV=38a76041346f64a384f569e090248ff947a1ecd3
+COMPLEMENT_CRYPTO_REV=fba7256c2e07fd517ea16bdc92ebe1b8907d691d
 # What the pinned suite's own yarn.lock resolves `matrix-js-sdk@^41` to;
 # named here so the client is a pin rather than whatever ^41 means today.
-JS_SDK_VERSION=41.5.0
+JS_SDK_VERSION=45.2.0
 # The proxy image the pinned suite starts (internal/deploy/deploy.go).
 # Pulled up front so a registry hiccup fails in seconds, not mid-suite.
 MITMPROXY_IMAGE=mitmproxy/mitmproxy:10.1.5

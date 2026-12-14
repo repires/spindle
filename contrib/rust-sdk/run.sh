@@ -25,7 +25,7 @@
 # Needs a Rust toolchain, git, curl. Port 8228 on loopback.
 set -euo pipefail
 
-RUST_SDK_REV=b18166c68bb958a21f0bca8b2d8320cb53583362  # matrix-sdk-0.19.1
+RUST_SDK_REV=12c29ad1b5d9aec29fc2987f9311d20881c4e7b2  # matrix-sdk-0.20.0
 here="$(cd "$(dirname "$0")" && pwd)"
 root="$(cd "$here/../.." && pwd)"
 RESULTS="${1:-tmp/rust-sdk/results.log}"

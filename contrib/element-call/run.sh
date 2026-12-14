@@ -55,7 +55,7 @@
 # that does not run here is not a regression.
 set -euo pipefail
 
-ELEMENT_CALL_REV=9f7c35cd8f84b12f9395e6aac56fd396a3921482
+ELEMENT_CALL_REV=f4eaa0909c69bab48d605f38aa36e520f5fa5de8
 case "${SPINDLE_PEER:-spindle}" in
     spindle)
         DEFAULT_SPECS="landing.spec.ts access.spec.ts create-call.spec.ts spa-call-sticky.spec.ts reconnect.spec.ts sfu-reconnect-bug.spec.ts errors.spec.ts widget/voice-call-dm.spec.ts spindle/ring-abandon.spec.ts spindle/five-party-churn.spec.ts spindle/restart-mid-call.spec.ts spindle/federated-call.spec.ts"
