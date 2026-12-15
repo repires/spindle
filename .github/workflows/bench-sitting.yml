@@ -136,9 +136,16 @@ jobs:
           python3 scripts/parity-gate.py docs/benchmarks/data "$GROUP" --markdown tmp/parity.md
           echo "status=$?" >> "$GITHUB_OUTPUT"
           cat tmp/parity.md >> "$GITHUB_STEP_SUMMARY" || true
+      # The sitting is filed as a pull request; the repository leaves the
+      # Actions "create and approve pull requests" setting off (#1163), so
+      # GITHUB_TOKEN cannot open it. The hive App's installation token
+      # can: it is a GitHub App, not the Actions user, so its pull
+      # requests are ordinary pull requests that reviewers may approve
+      # and merge. ${{ github.token }} keeps pushing the results branch
+      # and nothing else.
       - name: Open the pull request that files the sitting
         env:
-          GH_TOKEN: ${{ github.token }}
+          GH_TOKEN: ${{ steps.app-token.outputs.token }}
         run: |
           set -euo pipefail
           git config user.name "bench-sitting"
